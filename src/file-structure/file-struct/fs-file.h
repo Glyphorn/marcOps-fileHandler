@@ -7,7 +7,7 @@
 
 enum class FileType {
 
-    File, Directory, Symlink, Unspecified
+    File, Directory, Symlink, Block, FIFO, Socket, None, Unspecified
     
 };
 
@@ -20,7 +20,7 @@ private:
 
 
     
-FileType M_file_type;
+FileType M_file_type{FileType::None};
 path M_path;
 path M_absolute_path;
 
